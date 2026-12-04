@@ -61,7 +61,8 @@ export const ko: Translation = {
   'project.challenge.solution': '해결',
   'project.link.demo': '데모',
   'project.link.zenn': 'Zenn 글',
-  'project.link.store': '스토어',
+  'project.link.google-play': 'Google Play',
+  'project.link.app-store': 'App Store',
 
 
   'contact.lead': '업무 상담이나 문의는 아래 방법으로 연락해 주세요.',

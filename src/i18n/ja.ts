@@ -60,7 +60,8 @@ export const ja = {
   'project.challenge.solution': '解決',
   'project.link.demo': 'デモ',
   'project.link.zenn': 'Zenn記事',
-  'project.link.store': 'ストア',
+  'project.link.google-play': 'Google Play',
+  'project.link.app-store': 'App Store',
 
 
   'contact.lead': 'お仕事のご相談やご質問は、以下の方法でご連絡ください。',
