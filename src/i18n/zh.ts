@@ -61,7 +61,8 @@ export const zh: Translation = {
   'project.challenge.solution': '解决',
   'project.link.demo': '演示',
   'project.link.zenn': 'Zenn文章',
-  'project.link.store': '应用商店',
+  'project.link.google-play': 'Google Play',
+  'project.link.app-store': 'App Store',
 
 
   'contact.lead': '如有工作洽谈或疑问，请通过以下方式联系我。',

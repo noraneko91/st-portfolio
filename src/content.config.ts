@@ -132,8 +132,9 @@ const projects = defineCollection({
       .default([]),
     challenges: z.array(z.object({ problem: localized, solution: localized })).default([]),
     zenn: z.url().optional(),
-    // アプリストアのページ (Google Play など) / 앱 스토어 페이지 (Google Play 등)
-    store: z.url().optional(),
+    // アプリストアのページ / 앱 스토어 페이지
+    googlePlay: z.url().optional(),
+    appStore: z.url().optional(),
   }),
 });
 

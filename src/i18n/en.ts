@@ -61,7 +61,8 @@ export const en: Translation = {
   'project.challenge.solution': 'Solution',
   'project.link.demo': 'Demo',
   'project.link.zenn': 'Zenn article',
-  'project.link.store': 'Store',
+  'project.link.google-play': 'Google Play',
+  'project.link.app-store': 'App Store',
 
 
   'contact.lead': 'For work inquiries or questions, please get in touch using one of the options below.',

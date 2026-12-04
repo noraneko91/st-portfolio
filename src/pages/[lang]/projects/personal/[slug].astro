@@ -23,7 +23,8 @@ const t = useTranslations(lang);
 // リンク欄は公開先 (デモ・ストア)・Zenn だけ。GitHub のリポジトリは載せない / 링크 칸은 공개 주소 (데모)·Zenn만. GitHub 리포지토리는 싣지 않는다
 // 概要のすぐ後 (02) に置き、動くものを先に見せる / 개요 바로 뒤 (02)에 두어, 동작하는 것을 먼저 보여준다
 const links = [
-  ...(data.store ? [{ kind: 'store' as const, url: data.store }] : []),
+  ...(data.googlePlay ? [{ kind: 'google-play' as const, url: data.googlePlay }] : []),
+  ...(data.appStore ? [{ kind: 'app-store' as const, url: data.appStore }] : []),
   ...(data.demo ? [{ kind: 'demo' as const, url: data.demo }] : []),
   ...(data.zenn ? [{ kind: 'zenn' as const, url: data.zenn }] : []),
 ];
