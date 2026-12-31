@@ -111,3 +111,9 @@
 - id: gitlab
   name: GitLab
   category: tool
+- id: expo
+  name: Expo / React Native
+  category: framework
+- id: supabase
+  name: Supabase
+  category: cloud

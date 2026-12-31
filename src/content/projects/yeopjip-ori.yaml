@@ -1,0 +1,189 @@
+# 出典: リポジトリ (noraneko91/yeopjip-ori) の README・docs/PLAN.md・SETUP.md・コード・コミット履歴 (2026-12-31 時点) / 출처: 리포지토리 README·PLAN.md·SETUP.md·코드·커밋 이력 (2026-12-31 기준)
+# 非公開リポジトリのため github は書かない / 비공개 리포지토리라 github는 쓰지 않는다
+title:
+  ja: "옆집오리（Yeopjip Ori・地域コミュニティアプリ）"
+  en: "Yeopjip Ori (local community app)"
+  zh: "옆집오리（Yeopjip Ori，社区应用）"
+  ko: "옆집오리 (지역 커뮤니티 앱)"
+summary:
+  ja: "どこに住んでいても、グルメ・レビュー・イベント・生活の知恵などを地域ごとに短い文と写真で共有するコミュニティアプリ。翻訳ボタンで言語が違っても読める。Expo（React Native）と Supabase で Android・iOS 同時リリースを目指して開発中"
+  en: "A community app for sharing local food spots, reviews, events, and life tips by region in short posts with a photo, wherever you live, with a translate button for posts in other languages. In development with Expo (React Native) and Supabase, aiming to launch on Android and iOS together"
+  zh: "无论住在哪里，都能按地区用短文和图片分享美食、评价、活动和生活窍门的社区应用，带有翻译按钮，语言不同也能读懂。使用 Expo（React Native）和 Supabase 开发中，目标是 Android 与 iOS 同时上线"
+  ko: "어디에 살든 맛집·후기·이벤트·꿀팁 같은 사는 이야기를 지역별로 짧은 글과 사진으로 나누는 커뮤니티 앱. 번역 버튼으로 언어가 달라도 읽을 수 있다. Expo(React Native)와 Supabase로 Android·iOS 동시 출시를 목표로 개발 중"
+category: build
+status: in-progress
+# コミット履歴 (2026-12-30〜) から / 커밋 이력 (2026-12-30~)에서
+start: "2026-12"
+tech: [expo, react, typescript, supabase, postgresql]
+# 画像: Web 版を体験モード (サーバー接続なし、端末内の見本データ) で実際に動かし、スマホ幅 (390×844) で撮影 / 이미지: 웹 버전을 체험 모드로 실제 실행해 휴대폰 폭으로 촬영
+thumbnail:
+  src: /projects/yeopjip-ori/thumbnail.webp
+  alt:
+    ja: "紹介画面・ホームの投稿一覧・募集投稿の 3 画面"
+    en: "Three screens: intro, the home feed, and a recruitment post"
+    zh: "介绍画面、首页帖子列表、招募帖子三张画面"
+    ko: "소개 화면·홈 글 목록·모집 글 화면 3장"
+screenshots:
+  - src: /projects/yeopjip-ori/intro-1.webp
+    width: 540
+    height: 1169
+    alt:
+      ja: "最初の紹介画面 1：自由に付けられるテーマ"
+      en: "Intro screen 1: topics you can freely add"
+      zh: "首次介绍画面 1：可自由添加的主题"
+      ko: "처음 소개 화면 1: 자유롭게 붙이는 주제"
+  - src: /projects/yeopjip-ori/intro-2.webp
+    width: 540
+    height: 1169
+    alt:
+      ja: "紹介画面 2：住んでいる街から世界中まで"
+      en: "Intro screen 2: from your neighborhood to the whole world"
+      zh: "介绍画面 2：从自己住的地方到全世界"
+      ko: "소개 화면 2: 우리 동네부터 전 세계까지"
+  - src: /projects/yeopjip-ori/intro-3.webp
+    width: 540
+    height: 1169
+    alt:
+      ja: "紹介画面 3：翻訳ボタンで違う言語の投稿も読める"
+      en: "Intro screen 3: read posts in other languages with the translate button"
+      zh: "介绍画面 3：用翻译按钮阅读其他语言的帖子"
+      ko: "소개 화면 3: 번역 버튼으로 다른 언어 글도 읽기"
+  - src: /projects/yeopjip-ori/sign-in.webp
+    width: 540
+    height: 1169
+    alt:
+      ja: "ログイン画面（Apple・Google・メールの認証番号）"
+      en: "Sign-in screen (Apple, Google, or an email code)"
+      zh: "登录画面（Apple、Google、邮箱验证码）"
+      ko: "로그인 화면 (Apple·Google·이메일 인증번호)"
+  - src: /projects/yeopjip-ori/home.webp
+    width: 540
+    height: 1169
+    alt:
+      ja: "ホーム：住んでいる地域の投稿を 2 列のカードで一覧"
+      en: "Home: posts from your region in a two-column card grid"
+      zh: "首页：以两列卡片显示所在地区的帖子"
+      ko: "홈: 사는 지역의 글을 2칸 카드로 한눈에"
+  - src: /projects/yeopjip-ori/post.webp
+    width: 540
+    height: 1169
+    alt:
+      ja: "日本語の投稿の詳細と翻訳ボタン"
+      en: "A Japanese post with its translate button"
+      zh: "日语帖子详情与翻译按钮"
+      ko: "일본어 글 상세와 번역 버튼"
+  - src: /projects/yeopjip-ori/recruit.webp
+    width: 540
+    height: 1169
+    alt:
+      ja: "募集投稿：注意の案内が自動で付く"
+      en: "A recruitment post with an automatic safety notice"
+      zh: "招募帖子：自动附上注意提示"
+      ko: "모집 글: 주의 안내가 자동으로 붙는다"
+  - src: /projects/yeopjip-ori/compose.webp
+    width: 540
+    height: 1169
+    alt:
+      ja: "投稿画面：有効期間・テーマ・取引か募集かを選ぶ"
+      en: "Compose screen: choose how long it stays useful, topics, and whether it is a sale or recruitment"
+      zh: "发帖画面：选择有效期、主题以及是否为交易或招募"
+      ko: "글쓰기 화면: 쓸모 있는 기간·주제·거래나 모집 여부를 고른다"
+
+overview:
+  - ja: "どこに住んでいても使える、地域の生活情報を共有するコミュニティアプリです。グルメ・レビュー・イベント・割引・ビザ・病院など何でも、短い文と写真 1 枚で投稿し、検索すればひと目で分かることを目指しています。住む場所は世界 201 の国・地域から選べ、ホームにはその地域の投稿が並び、「近く」を押すと今いる場所の投稿に切り替わります。"
+    en: "A community app for sharing local life information, usable wherever you live. Food spots, reviews, events, discounts, visas, hospitals and more are posted as a short text with one photo, aiming for information you can grasp at a glance when you search. You pick where you live from 201 countries and regions, the home feed shows posts from there, and tapping \"Nearby\" switches to where you are now."
+    zh: "这是一款无论住在哪里都能使用、分享当地生活信息的社区应用。美食、评价、活动、折扣、签证、医院等都可以用一段短文和一张图片发布，目标是搜索时一眼就能看懂。居住地可从全球 201 个国家和地区中选择，首页显示该地区的帖子，点“附近”就会切换到当前所在地的帖子。"
+    ko: "어디에 살든 쓰는, 지역 생활 정보를 나누는 커뮤니티 앱입니다. 맛집·후기·이벤트·할인·비자·병원 등 무엇이든 짧은 글과 사진 한 장으로 올리고, 검색하면 한눈에 알 수 있게 하는 것이 목표입니다. 사는 곳은 전 세계 201개 나라·지역에서 고르고, 홈에는 그 지역의 글이 나오며, \"근처\"를 누르면 지금 있는 곳의 글로 바뀝니다."
+  - ja: "すべての投稿とコメントは翻訳ボタンで読めます。押したときだけ翻訳し、一度翻訳した結果は保存して次の人にもそのまま見せるので、翻訳 API の費用を抑えられます。アプリの表示は韓国語・英語・日本語から始めます。"
+    en: "Every post and comment can be read through a translate button. Translation runs only when pressed, and a translated result is saved and shown as-is to the next reader, keeping translation API costs down. The app UI starts in Korean, English, and Japanese."
+    zh: "所有帖子和评论都可以通过翻译按钮阅读。只有点击时才翻译，翻译过一次的结果会保存下来直接显示给下一个人，从而控制翻译 API 的费用。应用界面先提供韩语、英语和日语。"
+    ko: "모든 글과 댓글은 번역 버튼으로 읽을 수 있습니다. 눌렀을 때만 번역하고, 한 번 번역한 결과는 저장해 다음 사람에게 그대로 보여 줘서 번역 API 비용을 줄입니다. 앱 화면은 한국어·영어·일본어부터 엽니다."
+  - ja: "1 人で運営するので、詐欺につながりやすい機能は最初から入れていません。1 対 1 メッセージや非公開の投稿はなく、すべて公開です。携帯電話番号・メッセンジャー ID・口座番号・短縮 URL は投稿できず、危険な言葉を含む投稿は公開前に保留、3 人が通報すると非表示になり、違反が重なるほど利用停止が長くなります。"
+    en: "Because I run it alone, features that easily lead to scams are left out from the start: no one-to-one messages and no private posts, everything is public. Mobile numbers, messenger IDs, bank account numbers, and shortened URLs cannot be posted, posts with risky words are held before publishing, a post reported by three people is hidden, and repeated violations bring longer suspensions."
+    zh: "由于一个人运营，容易引发诈骗的功能从一开始就不加入：没有一对一消息和私密帖子，一切都公开。手机号码、通讯软件 ID、银行账号和短链接无法发布，含有危险词语的帖子在公开前会被暂缓，被 3 人举报的帖子会被隐藏，违规越多停用时间越长。"
+    ko: "혼자 운영하기 때문에 사기로 이어지기 쉬운 기능은 처음부터 넣지 않았습니다. 1:1 메시지와 비공개 글은 없고 모두 공개입니다. 휴대폰 번호·메신저 아이디·계좌번호·줄인 링크는 올릴 수 없고, 위험한 단어가 있는 글은 공개 전에 보류, 3명이 신고하면 숨김, 위반이 쌓일수록 정지 기간이 길어집니다."
+  - ja: "現在は開発中で、サーバーにつなぐ前は端末の中だけで動く体験モードで試せます。2026 年 12 月 30 日に作り始め、Android と iOS の同時リリースを目指しています。"
+    en: "It is in development; before connecting to the server, it runs in a demo mode that keeps everything on the device. I started on December 30, 2026, aiming to release on Android and iOS at the same time."
+    zh: "目前仍在开发中，连接服务器之前可以用只在设备内运行的体验模式试用。2026 年 12 月 30 日开始制作，目标是 Android 与 iOS 同时上线。"
+    ko: "지금은 개발 중이고, 서버를 연결하기 전에는 휴대폰 안에서만 도는 체험 모드로 써 볼 수 있습니다. 2026년 12월 30일에 만들기 시작했고, Android와 iOS 동시 출시를 목표로 하고 있습니다."
+phases: [requirements, basic-design, detailed-design, implementation, unit-test]
+stack:
+  - name: "Expo（React Native）"
+    version: "SDK 58 / RN 0.88"
+    purpose:
+      ja: "Android・iOS を一つのコードで作るアプリ本体。画面遷移は Expo Router"
+      en: "The app for Android and iOS from one codebase, with Expo Router for navigation"
+      zh: "用一套代码构建 Android 和 iOS 的应用本体，页面跳转使用 Expo Router"
+      ko: "Android·iOS를 한 코드로 만드는 앱 본체, 화면 이동은 Expo Router"
+  - name: "TypeScript"
+    version: "6.0"
+    purpose:
+      ja: "アプリ・テスト・ルール検査スクリプト"
+      en: "The app, tests, and rule-check scripts"
+      zh: "应用、测试和规则检查脚本"
+      ko: "앱·테스트·규칙 검사 스크립트"
+  - name: "Supabase"
+    purpose:
+      ja: "認証（Apple・Google・メール）、PostgreSQL、Row Level Security、Edge Function"
+      en: "Auth (Apple, Google, email), PostgreSQL, Row Level Security, and Edge Functions"
+      zh: "认证（Apple、Google、邮箱）、PostgreSQL、Row Level Security、Edge Function"
+      ko: "인증(Apple·Google·이메일)·PostgreSQL·Row Level Security·Edge Function"
+  - name: "Google Cloud Translation"
+    purpose:
+      ja: "投稿・コメントの翻訳（押したときだけ、結果は保存）"
+      en: "Translating posts and comments (only on demand, results cached)"
+      zh: "翻译帖子和评论（仅在点击时，结果会保存）"
+      ko: "글·댓글 번역 (누를 때만, 결과 저장)"
+  - name: "EAS（Expo Application Services）"
+    purpose:
+      ja: "クラウドでのビルド・署名・ストア提出"
+      en: "Cloud builds, signing, and store submission"
+      zh: "云端构建、签名与提交商店"
+      ko: "클라우드 빌드·서명·스토어 제출"
+decisions:
+  - topic:
+      ja: "安全ルールはまずサーバーに入れる"
+      en: "Putting safety rules in the server first"
+      zh: "安全规则先放在服务器上"
+      ko: "안전 규칙은 서버에 먼저"
+    reason:
+      ja: "アプリ側のチェックは迂回できるので、電話番号などの投稿ブロック、新規アカウントの投稿数制限、通報による非表示、公開範囲などは Supabase のデータベース（RLS・関数）で強制し、アプリはその結果を案内するだけにした"
+      en: "Checks in the app can be bypassed, so blocking phone numbers in posts, limiting posts from new accounts, hiding reported posts, and who can see what are enforced in the Supabase database (RLS and functions); the app only explains the result"
+      zh: "应用端的检查可以被绕过，因此禁止发布电话号码、限制新账号发帖数量、被举报后隐藏、可见范围等都在 Supabase 数据库（RLS 和函数）中强制执行，应用只负责提示结果"
+      ko: "앱 쪽 검사는 우회할 수 있어서, 글의 전화번호 차단·새 계정 글 수 제한·신고 시 숨김·공개 범위 같은 규칙은 Supabase 데이터베이스(RLS·함수)에서 강제하고, 앱은 그 결과를 안내만 하게 했다"
+    alternatives:
+      ja: "アプリの中だけでチェックする"
+      en: "Checking only inside the app"
+      zh: "只在应用内检查"
+      ko: "앱 안에서만 검사"
+  - topic:
+      ja: "構造とデザインのルールを自動で検査"
+      en: "Checking structure and design rules automatically"
+      zh: "自动检查结构与设计规则"
+      ko: "구조·디자인 규칙을 자동 검사"
+    reason:
+      ja: "色は theme の中だけ、Supabase は data 層の中だけ、画面の文言は翻訳ファイルに、お金のかかるサーバー関数は 1 か所からだけ呼ぶ、といったルールをスクリプトにして、型チェック・テストと一緒に npm run check で毎回確かめるようにした"
+      en: "Rules such as colors only in the theme, Supabase only in the data layer, UI text only in translation files, and paid server functions called from a single place are written as a script and checked every time with npm run check, together with type checks and tests"
+      zh: "把“颜色只在 theme 中定义”“Supabase 只在 data 层中使用”“界面文字写在翻译文件中”“收费的服务器函数只从一处调用”等规则写成脚本，和类型检查、测试一起用 npm run check 每次确认"
+      ko: "색은 theme 안에서만, Supabase는 data 층 안에서만, 화면 문구는 번역 파일에, 돈이 드는 서버 함수는 한 곳에서만 부른다 같은 규칙을 스크립트로 만들어, 타입 검사·테스트와 함께 npm run check로 매번 확인하게 했다"
+challenges:
+  - problem:
+      ja: "連絡先の書き込みを全部ふさぐと、お店の電話番号やブログのリンクのような役に立つ情報まで書けなくなる"
+      en: "Blocking every kind of contact detail would also block useful information such as shop phone numbers and blog links"
+      zh: "如果把所有联系方式都封锁，连店铺电话和博客链接这样有用的信息也无法发布"
+      ko: "연락처를 전부 막으면 가게 전화번호나 블로그 링크 같은 쓸모 있는 정보까지 못 쓰게 된다"
+    solution:
+      ja: "携帯電話番号・口座番号・メッセンジャー ID・短縮 URL だけを止め、お店の電話番号や外部リンクは許可。リンクは押すと行き先と注意を先に表示し、オープンチャットなどの連絡手段は販売・募集の投稿だけに許した"
+      en: "Only mobile numbers, account numbers, messenger IDs, and shortened URLs are blocked, while shop numbers and external links are allowed. Tapping a link first shows where it goes with a caution, and open-chat contact links are allowed only on sale and recruitment posts"
+      zh: "只禁止手机号码、银行账号、通讯软件 ID 和短链接，允许店铺电话和外部链接。点击链接会先显示目标地址和注意事项，开放聊天等联系方式只允许出现在出售和招募帖子中"
+      ko: "휴대폰 번호·계좌번호·메신저 아이디·줄인 링크만 막고 가게 전화번호와 외부 링크는 허용했다. 링크를 누르면 나가는 주소와 주의를 먼저 보여 주고, 오픈채팅 같은 연락 수단은 판매·모집 글에만 허용했다"
+  - problem:
+      ja: "サーバーの準備ができる前でも、画面と流れを実際の端末で確かめたい"
+      en: "I wanted to try screens and flows on a real device before the server was ready"
+      zh: "希望在服务器准备好之前，就能在真机上确认画面和流程"
+      ko: "서버를 준비하기 전에도 화면과 흐름을 실제 휴대폰에서 확인하고 싶었다"
+    solution:
+      ja: "データ層をインターフェースで分け、サーバー版と端末内（SQLite）だけで動く体験モード版を差し替えられるようにした。体験モードでは認証番号が固定で、見本の投稿が入っている"
+      en: "Split the data layer behind an interface so the server version and an on-device demo version (SQLite) can be swapped. The demo uses a fixed verification code and comes with sample posts"
+      zh: "用接口把数据层分开，使服务器版本与只在设备内（SQLite）运行的体验模式版本可以互换。体验模式的验证码固定，并带有示例帖子"
+      ko: "데이터 층을 인터페이스로 나눠, 서버 버전과 휴대폰 안(SQLite)에서만 도는 체험 모드 버전을 갈아끼울 수 있게 했다. 체험 모드는 인증번호가 고정이고 견본 글이 들어 있다"
