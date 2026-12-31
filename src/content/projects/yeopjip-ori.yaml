@@ -6,10 +6,12 @@ title:
   zh: "옆집오리（Yeopjip Ori，社区应用）"
   ko: "옆집오리 (지역 커뮤니티 앱)"
 summary:
-  ja: "どこに住んでいても、グルメ・レビュー・イベント・生活の知恵などを地域ごとに短い文と写真で共有するコミュニティアプリ。翻訳ボタンで言語が違っても読める。Expo（React Native）と Supabase で Android・iOS 同時リリースを目指して開発中"
-  en: "A community app for sharing local food spots, reviews, events, and life tips by region in short posts with a photo, wherever you live, with a translate button for posts in other languages. In development with Expo (React Native) and Supabase, aiming to launch on Android and iOS together"
-  zh: "无论住在哪里，都能按地区用短文和图片分享美食、评价、活动和生活窍门的社区应用，带有翻译按钮，语言不同也能读懂。使用 Expo（React Native）和 Supabase 开发中，目标是 Android 与 iOS 同时上线"
-  ko: "어디에 살든 맛집·후기·이벤트·꿀팁 같은 사는 이야기를 지역별로 짧은 글과 사진으로 나누는 커뮤니티 앱. 번역 버튼으로 언어가 달라도 읽을 수 있다. Expo(React Native)와 Supabase로 Android·iOS 동시 출시를 목표로 개발 중"
+  ja: "どこに住んでいても、グルメ・レビュー・イベント・生活の知恵などを地域ごとに短い文と写真で共有するコミュニティアプリ。翻訳ボタンで言語が違っても読める。Expo（React Native）と Supabase で 開発の初期段階。Android・iOS 同時リリースを目指している"
+  en: "A community app for sharing local food spots, reviews, events, and life tips by region in short posts with a photo, wherever you live, with a translate button for posts in other languages. In development with Expo (React Native) and Supabase, still in early development, aiming to launch on Android and iOS together"
+  zh: "无论住在哪里，都能按地区用短文和图片分享美食、评价、活动和生活窍门的社区应用，带有翻译按钮，语言不同也能读懂。使用 Expo（React Native）和 Supabase 开发中，目前处于开发初期，目标是 Android 与 iOS 同时上线"
+  ko: "어디에 살든 맛집·후기·이벤트·꿀팁 같은 사는 이야기를 지역별로 짧은 글과 사진으로 나누는 커뮤니티 앱. 번역 버튼으로 언어가 달라도 읽을 수 있다. Expo(React Native)와 Supabase로 개발 초기 단계이며 Android·iOS 동시 출시가 목표"
+# 一覧の先頭に表示 (本人の指定、固定したものの中では開始が新しい順) / 목록 맨 앞에 표시 (본인 지정, 고정한 것 중에서는 시작이 최근인 순)
+pinned: true
 category: build
 status: in-progress
 # コミット履歴 (2026-12-30〜) から / 커밋 이력 (2026-12-30~)에서
@@ -102,10 +104,10 @@ overview:
     en: "Because I run it alone, features that easily lead to scams are left out from the start: no one-to-one messages and no private posts, everything is public. Mobile numbers, messenger IDs, bank account numbers, and shortened URLs cannot be posted, posts with risky words are held before publishing, a post reported by three people is hidden, and repeated violations bring longer suspensions."
     zh: "由于一个人运营，容易引发诈骗的功能从一开始就不加入：没有一对一消息和私密帖子，一切都公开。手机号码、通讯软件 ID、银行账号和短链接无法发布，含有危险词语的帖子在公开前会被暂缓，被 3 人举报的帖子会被隐藏，违规越多停用时间越长。"
     ko: "혼자 운영하기 때문에 사기로 이어지기 쉬운 기능은 처음부터 넣지 않았습니다. 1:1 메시지와 비공개 글은 없고 모두 공개입니다. 휴대폰 번호·메신저 아이디·계좌번호·줄인 링크는 올릴 수 없고, 위험한 단어가 있는 글은 공개 전에 보류, 3명이 신고하면 숨김, 위반이 쌓일수록 정지 기간이 길어집니다."
-  - ja: "現在は開発中で、サーバーにつなぐ前は端末の中だけで動く体験モードで試せます。2026 年 12 月 30 日に作り始め、Android と iOS の同時リリースを目指しています。"
-    en: "It is in development; before connecting to the server, it runs in a demo mode that keeps everything on the device. I started on December 30, 2026, aiming to release on Android and iOS at the same time."
-    zh: "目前仍在开发中，连接服务器之前可以用只在设备内运行的体验模式试用。2026 年 12 月 30 日开始制作，目标是 Android 与 iOS 同时上线。"
-    ko: "지금은 개발 중이고, 서버를 연결하기 전에는 휴대폰 안에서만 도는 체험 모드로 써 볼 수 있습니다. 2026년 12월 30일에 만들기 시작했고, Android와 iOS 동시 출시를 목표로 하고 있습니다."
+  - ja: "現在は開発の初期段階で、サーバーにつなぐ前は端末の中だけで動く体験モードで試せます。2026 年 12 月 30 日に作り始め、Android と iOS の同時リリースを目指しています。"
+    en: "It is in early development; before connecting to the server, it runs in a demo mode that keeps everything on the device. I started on December 30, 2026, aiming to release on Android and iOS at the same time."
+    zh: "目前处于开发初期，连接服务器之前可以用只在设备内运行的体验模式试用。2026 年 12 月 30 日开始制作，目前处于开发初期，目标是 Android 与 iOS 同时上线。"
+    ko: "지금은 개발 초기 단계이고, 서버를 연결하기 전에는 휴대폰 안에서만 도는 체험 모드로 써 볼 수 있습니다. 2026년 12월 30일에 만들기 시작했고, Android와 iOS 동시 출시를 목표로 하고 있습니다."
 phases: [requirements, basic-design, detailed-design, implementation, unit-test]
 stack:
   - name: "Expo（React Native）"

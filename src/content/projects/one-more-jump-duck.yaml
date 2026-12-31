@@ -1,4 +1,4 @@
-# 出典: リポジトリ (sosogames-studio/one-more-jump-duck) の README・CLAUDE.md・docs/DEVELOPMENT.md・docs/RELEASE.md・コミット履歴 (2026-12-04 時点) / 출처: 리포지토리 README·CLAUDE.md·DEVELOPMENT.md·RELEASE.md·커밋 이력 (2026-12-04 기준)
+# 出典: リポジトリ (sosogames-studio/one-more-jump-duck) の README・CLAUDE.md・docs/DEVELOPMENT.md・docs/RELEASE.md・コミット履歴 (2026-12-31 時点) / 출처: 리포지토리 README·CLAUDE.md·DEVELOPMENT.md·RELEASE.md·커밋 이력 (2026-12-31 기준)
 # 非公開リポジトリのため github は書かない / 비공개 리포지토리라 github는 쓰지 않는다
 title:
   ja: "もう一段、アヒル！（モバイル 3D ゲーム）"
@@ -105,18 +105,22 @@ screenshots:
       ko: "지나온 우주 120곳의 탐험 도감"
 
 overview:
-  - ja: "sosogames-studio の 2 作目のモバイルゲームです。2026 年 10 月 24 日に作り始め、11 月 21 日に Google Play（175 か国）、12 月 3 日に App Store で公開しました。1 作目「あと一口、ペンギン！」は面白さが足りず公開を見送ったので、その経験を活かして初めて公開まで出し切った作品です。公開後もアップデートを続けています（2026 年 12 月時点で 1.2 系）。"
-    en: "The second mobile game from sosogames-studio. I started on October 24, 2026, released it on Google Play (175 countries) on November 21 and on the App Store on December 3. The first game, One More Bite, Penguin!, was not fun enough to release, so this is the first title I took all the way to launch, built on that experience. Updates continue after launch (version 1.2.x as of December 2026)."
-    zh: "这是 sosogames-studio 的第二款手机游戏。2026 年 10 月 24 日开始制作，11 月 21 日在 Google Play（175 个国家和地区）、12 月 3 日在 App Store 上线。第一款作品《再吃一口企鹅》趣味性不足而没有上线，这是吸取那次经验后第一款坚持到上线的作品。上线后也在持续更新（截至 2026 年 12 月为 1.2 版本系列）。"
-    ko: "sosogames-studio의 두 번째 모바일 게임입니다. 2026년 10월 24일에 만들기 시작해 11월 21일 Google Play(175개국), 12월 3일 App Store에 출시했습니다. 첫 작품 「한 입만 더, 펭귄!」은 재미가 부족해 출시하지 않았기 때문에, 그 경험을 살려 처음으로 출시까지 해낸 작품입니다. 출시 후에도 업데이트를 이어 가고 있습니다 (2026년 12월 기준 1.2 버전대)."
+  - ja: "sosogames-studio の 2 作目のモバイルゲームです。2026 年 10 月 24 日に作り始め、11 月 21 日に Google Play（175 か国）、12 月 3 日に App Store で公開しました。1 作目「あと一口、ペンギン！」は面白さが足りず公開を見送ったので、その経験を活かして初めて公開まで出し切った作品です。公開後もアップデートを続け、2026 年 12 月 27・28 日に両ストアで 1.6.1 を公開しました。"
+    en: "The second mobile game from sosogames-studio. I started on October 24, 2026, released it on Google Play (175 countries) on November 21 and on the App Store on December 3. The first game, One More Bite, Penguin!, was not fun enough to release, so this is the first title I took all the way to launch, built on that experience. Updates have continued since launch, with version 1.6.1 released on both stores on December 27–28, 2026."
+    zh: "这是 sosogames-studio 的第二款手机游戏。2026 年 10 月 24 日开始制作，11 月 21 日在 Google Play（175 个国家和地区）、12 月 3 日在 App Store 上线。第一款作品《再吃一口企鹅》趣味性不足而没有上线，这是吸取那次经验后第一款坚持到上线的作品。上线后持续更新，2026 年 12 月 27・28 日在两个商店发布了 1.6.1。"
+    ko: "sosogames-studio의 두 번째 모바일 게임입니다. 2026년 10월 24일에 만들기 시작해 11월 21일 Google Play(175개국), 12월 3일 App Store에 출시했습니다. 첫 작품 「한 입만 더, 펭귄!」은 재미가 부족해 출시하지 않았기 때문에, 그 경험을 살려 처음으로 출시까지 해낸 작품입니다. 출시 후에도 업데이트를 이어 가, 2026년 12월 27·28일 두 스토어에 1.6.1을 냈습니다."
   - ja: "画面下の丸いボタンを長押しして力をため、離すと子アヒルが次の雲へ跳びます。中心に着地すると PERFECT。冒険モードは 15 章 120 ステージで、手描きの絵本で進むストーリーとエンディングがあり、章ごとに動く・回る・消えるなどの仕掛けのある雲が増えていきます。無限モードは地上から宇宙の果てまで 120 区間を昇り続け、やさしい／むずかしいを選べます。"
     en: "Hold the round button at the bottom to build power and release to send the duckling to the next cloud; land in the center for a PERFECT. Adventure mode has 15 chapters and 120 stages with a story told through a hand-drawn picture book and an ending, adding clouds that move, spin, or vanish chapter by chapter. Endless mode climbs through 120 regions from the ground to the edge of the universe, in easy or hard."
     zh: "长按画面下方的圆形按钮蓄力，松开后小鸭跳向下一朵云。落在中心即为 PERFECT。冒险模式有 15 章 120 关，配有手绘绘本推进的故事和结局，每章会增加会移动、旋转、消失等机关的云朵。无限模式从地面一路穿过 120 个区间升到宇宙尽头，可选简单或困难。"
     ko: "화면 아래 둥근 버튼을 꾹 눌러 힘을 모으고 떼면 아기 오리가 다음 구름으로 뜁니다. 가운데에 착지하면 PERFECT. 모험 모드는 15장 120스테이지로, 손그림 그림책으로 이어지는 이야기와 엔딩이 있고 장마다 움직이고 돌고 사라지는 장치 구름이 늘어납니다. 무한 모드는 지상에서 우주 끝까지 120구간을 계속 올라가며, 쉬움/어려움을 고를 수 있습니다."
-  - ja: "PERFECT で集めたコインで、帽子・服・セット・カエルやクジラのスキンなど見た目だけの着せ替えができます（お金で能力は買えません）。ゲスト・Google・Apple アカウントで、今週と全期間のランキング、週間上位のコイン報酬、120 か所の宇宙探検図鑑や称号があります。12 言語対応です。"
-    en: "Coins from PERFECT landings buy cosmetic-only items such as hats, outfits, sets, and frog or whale skins (no pay-to-win). With a guest, Google, or Apple account there are weekly and all-time rankings, coin rewards for the weekly top, a 120-place space exploration guide, and titles. It supports 12 languages."
-    zh: "用 PERFECT 获得的金币可以购买帽子、衣服、套装以及青蛙、鲸鱼皮肤等仅改变外观的装扮（无法花钱买能力）。使用游客、Google、Apple 账号可参加本周和总排行榜、获得每周前几名的金币奖励，还有 120 个地点的宇宙探险图鉴和称号。支持 12 种语言。"
-    ko: "PERFECT로 모은 코인으로 모자·옷·세트·개구리와 고래 스킨 같은 외형만 바뀌는 꾸미기를 할 수 있습니다 (돈으로 능력을 살 수 없음). 게스트·Google·Apple 계정으로 이번 주·전체 랭킹, 주간 상위 코인 보상, 120곳의 우주 탐험 도감과 칭호가 있습니다. 12개 언어를 지원합니다."
+  - ja: "PERFECT で集めたコインで、帽子・服・セット・カエルやクジラのスキンなど見た目だけの着せ替えができます（お金で能力は買えません）。ゲスト・Google・Apple・カカオ・LINE アカウントで、今週と全期間のランキング、週間上位のコイン報酬、120 か所の宇宙探検図鑑や称号があります。12 言語対応です。"
+    en: "Coins from PERFECT landings buy cosmetic-only items such as hats, outfits, sets, and frog or whale skins (no pay-to-win). With a guest, Google, Apple, Kakao, or LINE account there are weekly and all-time rankings, coin rewards for the weekly top, a 120-place space exploration guide, and titles. It supports 12 languages."
+    zh: "用 PERFECT 获得的金币可以购买帽子、衣服、套装以及青蛙、鲸鱼皮肤等仅改变外观的装扮（无法花钱买能力）。使用游客、Google、Apple、Kakao、LINE 账号可参加本周和总排行榜、获得每周前几名的金币奖励，还有 120 个地点的宇宙探险图鉴和称号。支持 12 种语言。"
+    ko: "PERFECT로 모은 코인으로 모자·옷·세트·개구리와 고래 스킨 같은 외형만 바뀌는 꾸미기를 할 수 있습니다 (돈으로 능력을 살 수 없음). 게스트·Google·Apple·카카오·LINE 계정으로 이번 주·전체 랭킹, 주간 상위 코인 보상, 120곳의 우주 탐험 도감과 칭호가 있습니다. 12개 언어를 지원합니다."
+  - ja: "公開後のアップデートでは、冒険モードのステージイベント（雷・オーロラ・超新星など）と新しい雲、14 日間の日替わりミッション、シェアで受け取るイベント報酬、季節のセット衣装、次の雲までの力を示す距離ガイド、12 言語の手書きフォント、プッシュ通知（同意制）などを追加しました。"
+    en: "Post-launch updates added stage events in adventure mode (lightning, auroras, supernovas and more) and new clouds, a 14-day daily mission board, event rewards earned by sharing, seasonal outfit sets, a distance guide showing the power needed for the next cloud, a handwritten font in 12 languages, and opt-in push notifications."
+    zh: "上线后的更新加入了冒险模式的关卡事件（闪电、极光、超新星等）和新云朵、14 天的每日任务、通过分享获得的活动奖励、季节套装、显示跳到下一朵云所需力度的距离标尺、12 种语言的手写字体，以及需同意的推送通知等。"
+    ko: "출시 후 업데이트로 모험 모드의 스테이지 사건(번개·오로라·초신성 등)과 새 구름, 14일 일일 미션, 공유로 받는 이벤트 보상, 계절 세트 옷, 다음 구름까지 필요한 힘을 보여 주는 거리 자, 12개 언어 손글씨 글꼴, 푸시 알림(동의한 사람만) 등을 더했습니다."
   - ja: "Windows PC で開発しているため、iOS は GitHub Actions の macOS ランナーで署名・TestFlight へのアップロードまで自動化し、Mac なしで App Store に出しました。Sign in with Apple は Firebase の iOS ネイティブ連携を自分で作り、課金は StoreKit 2、広告は AdMob と ATT（トラッキング許可）を後のアップデートで追加しています。"
     en: "Because I develop on a Windows PC, I automated iOS signing and TestFlight uploads on a GitHub Actions macOS runner and shipped to the App Store without a Mac. I wrote the native iOS bridge for Sign in with Apple with Firebase myself, and added StoreKit 2 purchases plus AdMob with ATT (tracking permission) in later updates."
     zh: "由于在 Windows PC 上开发，我用 GitHub Actions 的 macOS 运行器自动完成 iOS 签名和上传 TestFlight，在没有 Mac 的情况下上架了 App Store。Sign in with Apple 与 Firebase 的 iOS 原生对接由我自己编写，内购（StoreKit 2）以及 AdMob 和 ATT（追踪许可）在之后的更新中加入。"
@@ -142,10 +146,10 @@ stack:
       ko: "점프 계산·구름 장치·카메라·UI·연출 등 게임 전체"
   - name: "Firebase"
     purpose:
-      ja: "Authentication（ゲスト・Google・Apple）・Firestore・Cloud Functions・App Check"
-      en: "Authentication (guest, Google, Apple), Firestore, Cloud Functions, and App Check"
-      zh: "Authentication（游客、Google、Apple）、Firestore、Cloud Functions、App Check"
-      ko: "Authentication(게스트·Google·Apple)·Firestore·Cloud Functions·App Check"
+      ja: "Authentication（ゲスト・Google・Apple・カカオ・LINE）・Firestore・Cloud Functions・App Check・Cloud Messaging（プッシュ通知）・Analytics"
+      en: "Authentication (guest, Google, Apple, Kakao, LINE), Firestore, Cloud Functions, App Check, Cloud Messaging (push notifications), and Analytics"
+      zh: "Authentication（游客、Google、Apple、Kakao、LINE）、Firestore、Cloud Functions、App Check、Cloud Messaging（推送通知）、Analytics"
+      ko: "Authentication(게스트·Google·Apple·카카오·LINE)·Firestore·Cloud Functions·App Check·Cloud Messaging(푸시 알림)·Analytics"
   - name: "Node.js"
     version: "22"
     purpose:
@@ -230,6 +234,21 @@ decisions:
       en: "Buying or renting a Mac"
       zh: "购买或租用 Mac"
       ko: "Mac 구매·대여"
+  - topic:
+      ja: "Android は小さな修正をゲーム内パッチで配信"
+      en: "Shipping small Android fixes as in-game patches"
+      zh: "Android 的小修改通过游戏内补丁发布"
+      ko: "Android는 작은 수정을 게임 안 패치로"
+    reason:
+      ja: "コード・画像・文章だけの修正は、ストアの審査を待たずに配信できるよう、パッチファイルを Firebase Hosting に置いてアプリ起動時に読み込む仕組みを作った。エンジン設定やネイティブ部分が変わる更新は通常どおりストアに出し、iOS は App Store の規約（2.5.2）に合わせてこの仕組みを使わない"
+      en: "So that fixes touching only code, images, or text can ship without waiting for store review, I built a system that hosts patch files on Firebase Hosting and loads them at app startup. Updates that change engine settings or native parts still go through the store as usual, and iOS does not use this system, following App Store guideline 2.5.2"
+      zh: "为了让只涉及代码、图片或文字的修改不必等待商店审核就能发布，我做了把补丁文件放在 Firebase Hosting、应用启动时加载的机制。修改引擎设置或原生部分的更新照常通过商店发布，iOS 则遵守 App Store 规定（2.5.2）不使用这一机制"
+      ko: "코드·그림·글만 바뀌는 수정은 스토어 심사를 기다리지 않고 낼 수 있게, 패치 파일을 Firebase Hosting에 두고 앱이 켜질 때 불러오는 구조를 만들었다. 엔진 설정이나 네이티브 부분이 바뀌는 업데이트는 평소처럼 스토어로 내고, iOS는 App Store 규정(2.5.2)에 맞춰 이 구조를 쓰지 않는다"
+    alternatives:
+      ja: "毎回ストアのアップデートを出す"
+      en: "Publishing a store update every time"
+      zh: "每次都通过商店更新"
+      ko: "매번 스토어 업데이트를 낸다"
 challenges:
   - problem:
       ja: "Google Play の個人アカウントは、本番公開の前に 14 日以上のクローズドテストが必要"
@@ -257,7 +276,7 @@ challenges:
       zh: "每次添加功能，都越来越难确认之前的行为没有被破坏"
       ko: "기능을 더할 때마다 예전 동작이 깨지지 않았는지 확인하기가 어려워진다"
     solution:
-      ja: "自動テストと、タッチ操作で何百回も着地し続けるプレイボット、実際の描画でのキャプチャテストを用意し、リリースのたびに全件実行している（現在約 5 万 3 千件のチェック）"
-      en: "Built automated tests, a touch-driven play bot that lands hundreds of times in a row, and real-renderer capture tests, and run them all before every release (about 53,000 checks today)"
-      zh: "准备了自动测试、用触摸操作连续落地数百次的游戏机器人以及真实渲染的截图测试，每次发布都全部运行（目前约 5.3 万项检查）"
-      ko: "자동 테스트, 터치 조작으로 수백 번 연속 착지하는 플레이 봇, 실제 화면으로 찍는 캡처 테스트를 만들어 출시할 때마다 전부 돌린다 (현재 약 5만 3천 건 검사)"
+      ja: "自動テストと、タッチ操作で何百回も着地し続けるプレイボット、実際の描画でのキャプチャテストを用意し、リリースのたびに全件実行している（現在約 5 万 4 千件のチェック）"
+      en: "Built automated tests, a touch-driven play bot that lands hundreds of times in a row, and real-renderer capture tests, and run them all before every release (about 54,000 checks today)"
+      zh: "准备了自动测试、用触摸操作连续落地数百次的游戏机器人以及真实渲染的截图测试，每次发布都全部运行（目前约 5.4 万项检查）"
+      ko: "자동 테스트, 터치 조작으로 수백 번 연속 착지하는 플레이 봇, 실제 화면으로 찍는 캡처 테스트를 만들어 출시할 때마다 전부 돌린다 (현재 약 5만 4천 건 검사)"
