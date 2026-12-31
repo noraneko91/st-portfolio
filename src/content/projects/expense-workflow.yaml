@@ -10,8 +10,10 @@ summary:
   zh: 处理从费用申请到多级审批流程的工作流 API（FastAPI・PostgreSQL）学习项目
   ko: 경비 신청부터 다단계 결재까지 다루는 워크플로 API (FastAPI·PostgreSQL) 학습 프로젝트
 category: learning
-status: in-progress
+# 他の開発に集中するため終了 (本人の判断)。最後のコミットは 2026-10-16 / 다른 개발에 집중하려고 종료 (본인 판단). 마지막 커밋 2026-10-16
+status: ended
 start: "2026-10"
+end: "2026-10"
 tech: [python, fastapi, sqlalchemy, postgresql, docker, github-actions]
 github:
   - https://github.com/noraneko91/expense-workflow
@@ -24,10 +26,10 @@ overview:
     en: State transitions are managed in a single transition table, and each one locks the row (SELECT ... FOR UPDATE) and records history in one transaction. The approval route is copied at submission so later organization changes do not affect documents in progress.
     zh: 状态转换集中在一张转换表中管理，行锁（SELECT ... FOR UPDATE）与历史记录在同一个事务中处理。审批路线在提交时复制，之后的组织变更不会影响进行中的单据。
     ko: 상태 전이는 전이표 한 곳에서 관리하고, 대상 행 잠금(SELECT ... FOR UPDATE)과 이력 기록을 한 트랜잭션으로 처리합니다. 결재선은 상신 시점에 복사해서, 이후 조직 변경이 진행 중인 문서에 영향을 주지 않게 했습니다.
-  - ja: 領収書は S3 の署名付き URL でクライアントから直接アップロードする設計で、ローカルとテストでは S3 互換のモック（moto）を使っています。AWS（RDS・S3・ECS・CDK）への移行は今後の予定です。
-    en: Receipts are uploaded directly from the client with S3 presigned URLs; locally and in tests an S3-compatible mock (moto) is used. Moving to AWS (RDS, S3, ECS, CDK) is planned.
-    zh: 收据通过 S3 预签名 URL 由客户端直接上传，本地和测试中使用兼容 S3 的模拟服务（moto）。今后计划迁移到 AWS（RDS、S3、ECS、CDK）。
-    ko: 영수증은 S3 presigned URL로 클라이언트가 직접 업로드하는 설계이고, 로컬과 테스트에서는 S3 호환 목(moto)을 씁니다. AWS(RDS·S3·ECS·CDK)로의 이전은 앞으로의 계획입니다.
+  - ja: 領収書は S3 の署名付き URL でクライアントから直接アップロードする設計で、ローカルとテストでは S3 互換のモック（moto）を使っています。AWS（RDS・S3・ECS・CDK）への移行も計画していましたが、ゲームとアプリの開発に集中するため、ここで終了しました。
+    en: Receipts are uploaded directly from the client with S3 presigned URLs; locally and in tests an S3-compatible mock (moto) is used. A move to AWS (RDS, S3, ECS, CDK) was planned, but I ended the project here to focus on game and app development.
+    zh: 收据通过 S3 预签名 URL 由客户端直接上传，本地和测试中使用兼容 S3 的模拟服务（moto）。也曾计划迁移到 AWS（RDS、S3、ECS、CDK），但为了专注于游戏和应用开发，项目在此结束。
+    ko: 영수증은 S3 presigned URL로 클라이언트가 직접 업로드하는 설계이고, 로컬과 테스트에서는 S3 호환 목(moto)을 씁니다. AWS(RDS·S3·ECS·CDK)로의 이전도 계획했지만, 게임과 앱 개발에 집중하려고 여기서 마무리했습니다.
 stack:
   - name: Python
     version: "3.12"
